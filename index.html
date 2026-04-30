@@ -14,31 +14,39 @@
     }
 
     header {
-      background-color: #2e7d32; /* green */
-      color: #ffeb3b; /* yellow */
+      background-color: #2e7d32;
+      color: #ffeb3b;
       text-align: center;
       padding: 25px;
     }
 
+    /* ✅ FIXED NAV BAR */
     nav {
       background-color: #388e3c;
-      text-align: center;
-      padding: 10px;
+      padding: 12px 0;
+      display: flex;
+      justify-content: center;
+      gap: 10px;
+      flex-wrap: wrap;
     }
 
     nav a {
       color: #ffeb3b;
-      margin: 0 15px;
       text-decoration: none;
       font-weight: bold;
+      padding: 10px 18px;
+      display: inline-block;
+      border-radius: 6px;
+      transition: 0.2s;
     }
 
     nav a:hover {
       text-decoration: underline;
+      background: rgba(255, 235, 59, 0.2);
     }
 
     .hero {
-      background-color: #fffde7; /* light yellow */
+      background-color: #fffde7;
       text-align: center;
       padding: 40px 20px;
     }
@@ -79,18 +87,18 @@
 </header>
 
 <nav>
-  <a href="#">Home</a>
-  <a href="#">Books</a>
-  <a href="#">Programs</a>
-  <a href="#">Contact</a>
+  <a href="#home">Home</a>
+  <a href="#books">Books</a>
+  <a href="#programs">Programs</a>
+  <a href="#contact">Contact</a>
 </nav>
 
-<section class="hero">
+<section id="home" class="hero">
   <h1>Welcome to Our Library!</h1>
   <p>Where every student discovers the joy of reading and learning.</p>
 </section>
 
-<div class="section">
+<div id="about" class="section">
   <h2>About Our School</h2>
   <p>
     Daniel Boone Elementary is a caring learning community where students are encouraged
@@ -98,7 +106,7 @@
   </p>
 </div>
 
-<div class="section">
+<div id="books" class="section">
   <h2>Our Library Goals</h2>
   <ul>
     <li>📖 Encourage a lifelong love of reading</li>
@@ -109,11 +117,19 @@
   </ul>
 </div>
 
-<div class="section">
+<div id="programs" class="section">
   <h2>Library Mission</h2>
   <p>
     Our mission is to support students in becoming curious, confident, and independent learners
     by providing access to books, technology, and meaningful learning experiences.
+  </p>
+</div>
+
+<div id="contact" class="section">
+  <h2>Contact</h2>
+  <p>
+    Email: library@danielbooneelementary.edu<br>
+    Phone: (555) 123-4567
   </p>
 </div>
 
