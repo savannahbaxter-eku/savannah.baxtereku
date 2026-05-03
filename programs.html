@@ -9,7 +9,6 @@
       margin: 0;
       font-family: Arial, sans-serif;
       background-color: #f6f8f2;
-      scroll-behavior: smooth;
     }
 
     header {
@@ -19,7 +18,7 @@
       padding: 20px;
     }
 
-    /* ✅ FIXED NAVIGATION (same across all pages) */
+    /* ✅ NAV FIXED AT TOP */
     nav {
       background-color: #388e3c;
       display: flex;
@@ -27,8 +26,9 @@
       gap: 10px;
       padding: 12px 0;
 
-      position: sticky;
+      position: fixed;
       top: 0;
+      width: 100%;
       z-index: 1000;
     }
 
@@ -42,6 +42,11 @@
 
     nav a:hover {
       background: rgba(255, 235, 59, 0.2);
+    }
+
+    /* ✅ Prevent overlap with nav */
+    .spacer {
+      height: 70px;
     }
 
     .container {
@@ -77,69 +82,64 @@
       padding: 15px;
       margin-top: 20px;
     }
-
-    section {
-      scroll-margin-top: 80px;
-    }
   </style>
 </head>
 
 <body>
 
-<header id="top">
-  <h1>Library Programs</h1>
-  <p>Supporting learning, reading, and creativity for all students</p>
-</header>
-
-<!-- ✅ FIXED NAV -->
+<!-- ✅ NAV FIRST -->
 <nav>
   <a href="index.html">Home</a>
   <a href="books.html">Books</a>
   <a href="programs.html">Programs</a>
-  <a href="#top">Top</a>
+  <a href="contact.html">Contact</a>
 </nav>
+
+<!-- ✅ Spacer -->
+<div class="spacer"></div>
+
+<header>
+  <h1>Library Programs</h1>
+  <p>Supporting learning, reading, and creativity for all students</p>
+</header>
 
 <div class="container">
 
-  <section id="programs">
+  <div class="program">
+    <h2>📖 Reading Buddies</h2>
+    <p>
+      Older students help younger students practice reading skills.
+      This program builds confidence, fluency, and friendships through shared reading.
+    </p>
+  </div>
 
-    <div class="program">
-      <h2>📖 Reading Buddies</h2>
-      <p>
-        Older students help younger students practice reading skills.
-        This program builds confidence, fluency, and friendships through shared reading.
-      </p>
-    </div>
+  <div class="program">
+    <h2>📚 Book Checkout Days</h2>
+    <p>
+      Students visit the library weekly to check out books that match their interests and reading levels.
+    </p>
+  </div>
 
-    <div class="program">
-      <h2>📚 Book Checkout Days</h2>
-      <p>
-        Students visit the library weekly to check out books that match their interests and reading levels.
-      </p>
-    </div>
+  <div class="program">
+    <h2>🌟 Reading Challenges</h2>
+    <p>
+      Students set reading goals and earn rewards for completing books and meeting milestones.
+    </p>
+  </div>
 
-    <div class="program">
-      <h2>🌟 Reading Challenges</h2>
-      <p>
-        Students set reading goals and earn rewards for completing books and meeting milestones.
-      </p>
-    </div>
+  <div class="program">
+    <h2>Digital Literacy Lessons</h2>
+    <p>
+      Students learn how to safely use technology, research topics, and evaluate online information.
+    </p>
+  </div>
 
-    <div class="program">
-      <h2>Digital Literacy Lessons</h2>
-      <p>
-        Students learn how to safely use technology, research topics, and evaluate online information.
-      </p>
-    </div>
-
-    <div class="program highlight">
-      <h2>Special Events</h2>
-      <p>
-        We celebrate events like Read Across America, Book Fairs, and author visits to inspire a love of reading.
-      </p>
-    </div>
-
-  </section>
+  <div class="program highlight">
+    <h2>Special Events</h2>
+    <p>
+      We celebrate events like Read Across America, Book Fairs, and author visits to inspire a love of reading.
+    </p>
+  </div>
 
 </div>
 
