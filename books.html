@@ -9,7 +9,6 @@
       font-family: Arial, sans-serif;
       margin: 0;
       background-color: #f6f8f2;
-      scroll-behavior: smooth;
     }
 
     header {
@@ -19,7 +18,7 @@
       padding: 20px;
     }
 
-    /* ✅ FIXED NAVIGATION (works across site) */
+    /* ✅ NAVIGATION BAR (fixed at top) */
     nav {
       background-color: #388e3c;
       display: flex;
@@ -27,8 +26,9 @@
       gap: 10px;
       padding: 12px 0;
 
-      position: sticky;
+      position: fixed;
       top: 0;
+      width: 100%;
       z-index: 1000;
     }
 
@@ -44,15 +44,15 @@
       background: rgba(255, 235, 59, 0.2);
     }
 
+    /* ✅ Prevent content from hiding under fixed nav */
+    .spacer {
+      height: 70px;
+    }
+
     .container {
       max-width: 1000px;
       margin: auto;
       padding: 20px;
-    }
-
-    /* SECTION ANCHOR SPACING FIX */
-    section {
-      scroll-margin-top: 80px;
     }
 
     .book {
@@ -90,59 +90,57 @@
 
 <body>
 
-<header id="top">
+<!-- ✅ NAV FIRST -->
+<nav>
+  <a href="index.html">Home</a>
+  <a href="books.html">Books</a>
+  <a href="programs.html">Programs</a>
+  <a href="contact.html">Contact</a>
+</nav>
+
+<!-- ✅ Spacer so content isn't hidden -->
+<div class="spacer"></div>
+
+<header>
   <h1>Incoming Books</h1>
   <p>New stories coming soon to our library!</p>
 </header>
 
-<!-- ✅ FIXED NAVIGATION -->
-<nav>
-  <a href="index.html">Home</a>
-  <a href="#books">Books</a>
-  <a href="#top">Top</a>
-</nav>
-
 <div class="container">
 
-  <section id="books">
-
-    <!-- BOOK 1 -->
-    <div class="book">
-      <img src="https://covers.openlibrary.org/b/id/10594763-L.jpg" alt="Book Cover">
-      <div class="book-info">
-        <h2>The Wild Robot</h2>
-        <p>
-          A robot named Roz wakes up alone on a wild island and must learn how to survive
-          and connect with the animals around her. A story about nature, friendship, and belonging.
-        </p>
-      </div>
+  <!-- BOOK 1 -->
+  <div class="book">
+    <img src="https://covers.openlibrary.org/b/id/10594763-L.jpg" alt="The Wild Robot">
+    <div class="book-info">
+      <h2>The Wild Robot</h2>
+      <p>
+        A robot named Roz wakes up alone on a wild island and must learn how to survive
+        and connect with the animals around her.
+      </p>
     </div>
+  </div>
 
-    <!-- BOOK 2 -->
-    <div class="book">
-      <img src="https://covers.openlibrary.org/b/id/8370221-L.jpg" alt="Book Cover">
-      <div class="book-info">
-        <h2>Wonder</h2>
-        <p>
-          A boy born with facial differences enters school for the first time and teaches others
-          about kindness, acceptance, and courage.
-        </p>
-      </div>
+  <!-- BOOK 2 -->
+  <div class="book">
+    <img src="https://covers.openlibrary.org/b/id/8370221-L.jpg" alt="Wonder">
+    <div class="book-info">
+      <h2>Wonder</h2>
+      <p>
+        A boy with facial differences enters school and teaches others about kindness.
+      </p>
     </div>
+  </div>
 
-    <!-- BOOK 3 -->
-    <div class="book">
-      <img src="https://covers.openlibrary.org/b/id/8311996-L.jpg" alt="Book Cover">
-      <div class="book-info">
-        <h2>Charlotte’s Web</h2>
-        <p>
-          A heartwarming story about friendship between a pig named Wilbur and a spider named Charlotte,
-          who tries to save his life through her clever web-writing.
-        </p>
-      </div>
+  <!-- BOOK 3 -->
+  <div class="book">
+    <img src="https://covers.openlibrary.org/b/id/8311996-L.jpg" alt="Charlotte's Web">
+    <div class="book-info">
+      <h2>Charlotte’s Web</h2>
+      <p>
+        A touching story about friendship between Wilbur the pig and Charlotte the spider.
+      </p>
     </div>
-
-  </section>
+  </div>
 
 </div>
 
